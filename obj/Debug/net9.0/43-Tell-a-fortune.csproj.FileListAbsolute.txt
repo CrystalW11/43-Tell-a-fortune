@@ -1,0 +1,14 @@
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\bin\Debug\net9.0\43-Tell-a-fortune.exe
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\bin\Debug\net9.0\43-Tell-a-fortune.deps.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\bin\Debug\net9.0\43-Tell-a-fortune.runtimeconfig.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\bin\Debug\net9.0\43-Tell-a-fortune.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\bin\Debug\net9.0\43-Tell-a-fortune.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\43-Tell-a-fortune.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\43-Tell-a-fortune.AssemblyInfoInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\43-Tell-a-fortune.AssemblyInfo.cs
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\43-Tell-a-fortune.csproj.CoreCompileInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\43-Tell-a-fortune.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\refint\43-Tell-a-fortune.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\43-Tell-a-fortune.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\43-Tell-a-fortune.genruntimeconfig.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\43-Tell-a-fortune\obj\Debug\net9.0\ref\43-Tell-a-fortune.dll
